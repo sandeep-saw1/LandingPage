@@ -1,0 +1,310 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+body,
+html {
+  height: 100%;
+  width: 100%;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  width: 100%;
+  border-bottom: 1px solid black;
+}
+.logo {
+  margin-left: 4vw;
+  font-weight: 500;
+}
+.list {
+  display: flex;
+  gap: 4vw;
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: black;
+  font-weight: 700;
+}
+a:hover {
+  color: #f71c94;
+}
+.button {
+  display: flex;
+  gap: 2vw;
+}
+button:hover {
+  background-color: rgb(85, 85, 255);
+}
+.btn1,
+.btn2 {
+  padding: 4px;
+  font-weight: 600;
+  border-radius: 5px;
+  height: 30px;
+  border: none;
+  cursor: pointer;
+  background-color: #f71c94;
+  color: white;
+}
+.btn1 {
+  width: 5vw;
+}
+.btn2 {
+  width: 5vw;
+  margin-right: 4vw;
+}
+.menu {
+  font-weight: 700;
+  display: none;
+}
+.home {
+  height: calc(100vh - 70px);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.left-sectin {
+  height: 100%;
+  width: 50%;
+  padding: 4vw;
+}
+.left-sectin h1 {
+  font-size: 5vw;
+}
+span {
+  color: #f71c94;
+}
+.left-sectin p {
+  margin-top: 2vw;
+  line-height: 1.5;
+}
+.left-sectin button {
+  padding: 1vw;
+  color: white;
+  background-color: #f71c94;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover {
+  background-color: rgb(98, 98, 255);
+  border: 1px solid black;
+}
+.right-section {
+  height: 100%;
+  width: 50%;
+}
+.right-section img {
+  height: 100%;
+  width: 100%;
+}
+.Courses {
+  width: 100%;
+  padding-bottom: 3vw;
+}
+.Courses h2 {
+  margin-left: 30%;
+  font-size: 3vw;
+}
+.my-course {
+  display: flex;
+  margin-top: 3vw;
+  justify-content: center;
+  align-items: center;
+  padding: 3vw;
+  gap: 10px;
+}
+.course-1,
+.course-2,
+.course-3,
+.course-4 {
+  border: 1px solid black;
+  padding: 2vw;
+  border-radius: 10px;
+  transition: all 0.3s ease; /* ✅ smooth hover */
+}
+.course-1 img,
+.course-2 img,
+.course-3 img,
+.course-4 img {
+  height: 200px;
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.course-1:hover,
+.course-2:hover,
+.course-3:hover,
+.course-4:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+.course-1 p,
+.course-2 p,
+.course-3 p,
+.course-4 p {
+  margin-top: 4px;
+}
+.course-1 button,
+.course-2 button,
+.course-3 button,
+.course-4 button {
+  margin-top: 1vw;
+  padding: 8px;
+  background-color: #f71c94;
+  border: 1px solid black;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+.course-1 button:hover,
+.course-2 button:hover,
+.course-3 button:hover,
+.course-4 button:hover {
+  background-color: rgb(69, 148, 251);
+}
+footer {
+  width: 100%;
+  background-color: #293646;
+  padding: 2vw 0;
+}
+footer .icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  gap: 20px;
+}
+footer .icon i {
+  font-size: 2vw;
+  cursor: pointer;
+}
+footer .icon #youtube {
+  color: red;
+}
+footer .icon #insta {
+  color: rgb(228, 58, 1);
+}
+footer .icon #link {
+  color: rgb(50, 50, 209);
+}
+footer .icon #git {
+  color: gray;
+}
+footer .icon #face {
+  color: rgb(66, 68, 226);
+}
+footer .icon #twi {
+  color: rgb(0, 110, 255);
+}
+footer .contactpage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap; /* ✅ small screen fix */
+}
+footer h3 {
+  color: #999999;
+}
+footer .input {
+  padding: 10px;
+  width: 17vw;
+  outline: none;
+}
+footer button {
+  padding: 10px;
+  width: 7vw;
+  background-color: #f71c94;
+  border: none;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+footer .para {
+  display: flex;
+  justify-content: center;
+  margin-top: 3vw;
+  color: #999999;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .list,
+  .button {
+    display: none;
+  }
+  .menu {
+    display: block;
+    margin-right: 3vw;
+  }
+  .home {
+    flex-wrap: wrap;
+    padding: 3vw;
+  }
+  .left-sectin {
+    width: 100%;
+    height: auto;
+    padding: 5vw;
+    text-align: center;
+  }
+  .left-sectin h1 {
+    font-size: 7vw;
+    margin-top: 3vw;
+  }
+  .left-sectin p {
+    font-size: 3.5vw;
+    margin-top: 3vw;
+  }
+  .left-sectin button {
+    width: auto;
+    padding: 10px 20px;
+    margin-top: 6vw;
+  }
+  .right-section {
+    width: 100%;
+    height: auto;
+  }
+  .right-section img {
+    width: 100%;
+    height: auto;
+  }
+  .my-course {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .course-1,
+  .course-2,
+  .course-3,
+  .course-4 {
+    width: 100%;
+    max-width: 350px;
+    margin: 10px 0;
+  }
+  .course-1 img,
+  .course-2 img,
+  .course-3 img,
+  .course-4 img {
+    height: auto;
+    max-height: 200px;
+  }
+  .course-1 button,
+  .course-2 button,
+  .course-3 button,
+  .course-4 button {
+    width: 100%;
+  }
+  footer .input {
+    width: 70%;
+  }
+  footer button {
+    width: auto;
+    padding: 10px 20px;
+  }
+}
